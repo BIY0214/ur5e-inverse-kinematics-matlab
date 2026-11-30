@@ -1,0 +1,9 @@
+*.asv
+*.m~
+~$*
+*.tmp
+*.mp4
+*.mov
+*.zip
+.DS_Store
+Thumbs.db
